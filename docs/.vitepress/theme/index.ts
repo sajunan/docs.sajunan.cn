@@ -31,7 +31,7 @@ function printConsoleEgg() {
     'color:#64748b;font-size:12px;line-height:1.6;'
   )
   console.log(
-    '%c彩蛋   : 源码里藏着一串 flag，试试 Ctrl+U 搜索 flag{。\n         也可以解开这串 Base64：54GM5rOo5aGU6I+y6LCi6LCi5Za1\n         隐藏页面 /secret/ 需要街机指令：↑↑↓↓←→←→BA',
+    '%c彩蛋   : 解开这串 Base64：54GM5rOo5aGU6I+y6LCi6LCi5Za1\n         隐藏页面 /secret/ 需要街机指令：↑↑↓↓←→←→BA',
     'color:#f59e0b;font-size:13px;line-height:1.6;'
   )
   console.log(

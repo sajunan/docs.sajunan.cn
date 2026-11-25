@@ -1,7 +1,17 @@
 User-agent: *
-Content-Signal: search=yes, ai-train=yes, ai-input=yes
+Content-Signal: search=yes, ai-train=no, ai-input=no
 Disallow:
 
-Sitemap: https://docs.sajunan.cn/sitemap.xml
+User-agent: GPTBot
+Disallow: /
 
-# Easter egg: flag{54GM5rOo5aGU6I+y6LCi6LCi5Za1}
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://docs.sajunan.cn/sitemap.xml

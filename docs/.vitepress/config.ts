@@ -132,7 +132,7 @@ const enThemeConfig: DefaultTheme.Config = {
   },
   footer: {
     message: 'Understand attacks to build better defenses.',
-    copyright: '© 2026 Inui Sajuna. All Rights Reserved.'
+    copyright: '© 2026 SAJUNAN. All Rights Reserved.'
   },
   notFound: {
     code: '404',
@@ -251,7 +251,7 @@ const jaThemeConfig: DefaultTheme.Config = {
   },
   footer: {
     message: '攻撃を理解して、より良い防御を。',
-    copyright: '© 2026 Inui Sajuna. All Rights Reserved.'
+    copyright: '© 2026 SAJUNAN. All Rights Reserved.'
   },
   notFound: {
     code: '404',
@@ -298,20 +298,12 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
     ['meta', { name: 'theme-color', content: '#2563eb' }],
-    ['meta', { name: 'author', content: 'Inui Sajuna' }],
     [
       'meta',
       {
         name: 'keywords',
         content:
           'CTF,CTF 新手手册,CTF Handbook,CTF ハンドブック,网络安全,密码学,cryptography,暗号学,Web 安全,web security,Pwn,Reverse,リバース,Misc,取证,forensics,フォレンジック,区块链,blockchain,ブロックチェーン,AI 安全,AI security,AI セキュリティ,单片机,硬件,MCU,hardware,マイコン'
-      }
-    ],
-    [
-      'meta',
-      {
-        name: 'ctf-easter-egg',
-        content: 'flag{54GM5rOo5aGU6I+y6LCi6LCi5Za1}'
       }
     ],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
@@ -328,10 +320,15 @@ export default defineConfig({
   sitemap: {
     hostname: siteUrl,
     transformItems(items) {
-      return items.filter((item) => {
-        const page = item.url.replace(/^\/+/, '')
-        return page !== '404' && page !== 'en/404' && !page.includes('secret')
-      })
+      return items
+        .filter((item) => {
+          const page = item.url.replace(/^\/+/, '')
+          return page !== '404' && page !== 'en/404' && !page.includes('secret')
+        })
+        .map((item) => {
+          delete item.lastmod
+          return item
+        })
     }
   },
 
@@ -424,8 +421,8 @@ export default defineConfig({
       url,
       mainEntityOfPage: url,
       author: {
-        '@type': 'Person',
-        name: 'Inui Sajuna',
+        '@type': 'Organization',
+        name: 'SAJUNAN',
         url: siteUrl
       },
       isPartOf: { '@type': 'WebSite', name: siteName, url: siteUrl },
@@ -457,12 +454,14 @@ export default defineConfig({
   },
 
   transformHtml(code, _id, ctx) {
+    let html = code.replace(/<meta name="generator"[^>]*>\s*/g, '')
     if (ctx.page === '404.md' || ctx.page === '404.html') {
-      return code.replace(
+      html = html.replace(
         '</head>',
         '<meta name="robots" content="noindex, nofollow"></head>'
       )
     }
+    return html
   },
 
   themeConfig: {
@@ -564,7 +563,7 @@ export default defineConfig({
 
     footer: {
       message: '以攻促防，从理解攻击开始学习安全。',
-      copyright: '© 2026 Inui Sajuna. All Rights Reserved.'
+      copyright: '© 2026 SAJUNAN. All Rights Reserved.'
     },
 
     notFound: {
