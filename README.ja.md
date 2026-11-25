@@ -202,7 +202,7 @@ pnpm -F=docs dev
 ## ライセンス
 
 - ソースコード：MIT License。[LICENSE](LICENSE) を参照
-- 記事、画像などのコンテンツ：© 2026 Inui Sajuna。[LICENSE-CONTENT.md](LICENSE-CONTENT.md) を参照
+- 記事、画像などのコンテンツ：© 2026 SAJUNAN。[LICENSE-CONTENT.md](LICENSE-CONTENT.md) を参照
 - サードパーティのフォントと依存関係：[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) と [docs/public/fonts/OFL.txt](docs/public/fonts/OFL.txt) を参照
 
 ## 謝辞

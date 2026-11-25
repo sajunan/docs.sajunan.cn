@@ -196,7 +196,7 @@ There are a few hidden things in the console, the page source, a hidden page and
 ## License
 
 - Source code: MIT License, see [LICENSE](LICENSE)
-- Articles and images: © 2026 Inui Sajuna, see [LICENSE-CONTENT.md](LICENSE-CONTENT.md)
+- Articles and images: © 2026 SAJUNAN, see [LICENSE-CONTENT.md](LICENSE-CONTENT.md)
 - Third-party fonts and dependencies: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and [docs/public/fonts/OFL.txt](docs/public/fonts/OFL.txt)
 
 ## Credits

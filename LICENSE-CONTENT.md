@@ -10,7 +10,7 @@
 
 `docs/` 下的文章、题解、插图、站点设计等内容：
 
-© 2026 Inui Sajuna. All Rights Reserved.
+© 2026 SAJUNAN. All Rights Reserved.
 
 - 允许个人学习、引用和注明出处的非商业转载
 - 未经书面许可，不得用于商业用途或大规模复制发布

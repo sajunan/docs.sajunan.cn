@@ -202,7 +202,7 @@ pnpm -F=docs dev
 ## 许可证
 
 - 源代码：MIT License，见 [LICENSE](LICENSE)
-- 文章、图片等内容：© 2026 Inui Sajuna，见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)
+- 文章、图片等内容：© 2026 SAJUNAN，见 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)
 - 第三方字体与依赖：见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) 与 [docs/public/fonts/OFL.txt](docs/public/fonts/OFL.txt)
 
 ## 致谢
