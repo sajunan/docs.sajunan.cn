@@ -276,6 +276,11 @@ export default defineConfig({
   description: siteDescription,
   cleanUrls: true,
   lastUpdated: true,
+  // Cloudflare Speed Brain 会拒绝非文档的预取请求（503），关闭 VitePress 的
+  // <link rel="prefetch"> 预取，避免每页产生控制台/网络报错。
+  router: {
+    prefetchLinks: false
+  },
 
   locales: {
     root: { label: '简体中文', lang: 'zh-CN' },
